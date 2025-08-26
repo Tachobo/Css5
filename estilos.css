@@ -1,0 +1,84 @@
+
+body {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  background: #f3f8fd;
+  color: #1f2937;
+  margin: 0;
+}
+
+.gota {
+  padding: 10px 20px;
+  overflow: hidden; 
+}
+
+.brand { 
+  float: left; 
+}
+.brand img { 
+  height: 28px; 
+  vertical-align: middle; 
+  margin-right: 8px; 
+}
+.brand span { 
+  font-weight: 700; 
+  vertical-align: middle; 
+}
+
+.menu { 
+  float: right; 
+}
+.menu a {
+  text-decoration: none;
+  color: #1f2937;
+  margin-left: 20px;
+  font-weight: 500;
+}
+.menu .signup {
+  background: #57b6fa;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.hero-table {
+  display: table;
+  width: 100%;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 40px;
+}
+.hero-cell {
+  display: table-cell;
+  vertical-align: middle;
+}
+.hero-left {
+  width: 50%;
+  padding-right: 20px;
+}
+.hero-right {
+  width: 50%;
+  text-align: right;
+}
+.hero-right .person {
+  max-width: 70%;
+  height: auto;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+.hero-left p {
+  color: #5b6677;
+  margin-bottom: 24px;
+}
+
+.btn {
+  background: #57b6fa;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(87,182,250,0.3);
+}
